@@ -1,7 +1,6 @@
 ## Adding embedded-daq packages to EOL Debian and Ubuntu repositories
 
-This assumes that nidas and embedded-daq git trees are in the same directory.
-
+This assumes that nidas and embedded-daq git trees have been cloned into the same directory.  In that case the run_docker.sh script will mount both the nidas and embedded-daq directories to the docker container.
 
 ### To install in bionic repo for i386
 ```sh
